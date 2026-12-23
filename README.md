@@ -41,7 +41,7 @@ See [all my courses and certificates](https://github.com/Saoussen-CH/Portfolio_o
 
 I've given more than 20 talks and workshops for tech communities in Tunisia, Egypt, the UAE, Saudi Arabia, Germany, Poland and the UK. My topics are multi-agent systems, testing AI agents and running them in production.
 
-Watch two of them, from WeAreDevelopers World Congress 2026:
+Watch two of them, from **WeAreDevelopers World Congress 2026**:
 - [Designing and deploying distributed multi-agent systems](https://www.wearedevelopers.com/en/videos/1976/designing-and-deploying-distributed-multimodal-multi-agent-systems-with-google-s-ai-stac)
 - [Building and deploying multi-agent systems with Google ADK](https://www.wearedevelopers.com/en/videos/1918/building-and-deploying-multi-agent-systems-with-adk-and-vertex-ai)
 
