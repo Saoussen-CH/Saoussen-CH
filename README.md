@@ -48,8 +48,8 @@ Watch two of them, from **WeAreDevelopers World Congress 2026**:
 ### ✍️ What I write
 
 **Official Google codelabs**, with Mete Atamel from Google
-- [Build a creative studio run by six AI agents](https://codelabs.developers.google.com/ai-creative-studio-adk-a2a)
-- [Build an agent that sends you the tech news every day](https://codelabs.developers.google.com/tech-digest-managed-agent)
+- [Build a Multi-Agent Creative Studio with Google's Agent Stack: ADK, A2A, MCP on Cloud Run & Agent Runtime](https://codelabs.developers.google.com/ai-creative-studio-adk-a2a)
+- [Build a Daily Tech Digest Agent with Managed Agents on the Gemini API](https://codelabs.developers.google.com/tech-digest-managed-agent)
 
 **Article series**, on Medium and the Google Cloud publication
 - [Distributed multi-agent systems with Google's AI stack](https://medium.com/google-cloud/building-distributed-multi-agent-systems-with-googles-ai-stack-part-1-c2f872f35bcf) (6 parts)
