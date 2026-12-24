@@ -10,7 +10,7 @@
 <a href="https://sessionize.com/saoussen-chaabnia/"><img src="https://img.shields.io/badge/Sessionize-Speaker-1AB394?style=flat-square&amp;labelColor=444&amp;logo=sessionize&amp;logoColor=white" alt="Sessionize"></a>
 </p>
 
-I build AI systems for real, and I explain them in plain words to the people who need them. Many AI projects fail because the business and the technical side don't understand each other. I work on both.
+I build AI systems, and I explain them in plain words to the people who need them. Many AI projects fail because the business and the technical side don't understand each other. I work on both.
 
 ### 💼 What I do
 
